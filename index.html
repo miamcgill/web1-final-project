@@ -1,20 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="Styles" href="styles.css">
+    <title>My Final ProjectS</title>
+    <link rel="Stylesheet" href="Styles/styles.css">
 </head>
 <body>
     <!--Start with the navigation-->
-    <nav>
+    <img src="images/logo.png" alt="logo" class="nav-logo" width="300">
+    <nav class="navbar">
     <ul> 
-        <li>Home</li>
-        <li>About Us</li>
-        <li>Services</li>
-        <li>Team</li>
-        <li>Contact</li>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
 <!--to do the search button i asked my lovely friend simone to help! after taking a look at thier code i almost compleatly forgot and had to look it up but after some googling it jogged my memorie-->
@@ -36,7 +40,7 @@
     <main>
 
     <!--About us page + pingpong image-->
-    <section>
+    <section class="container">
     <h2>About Us</h2>
     <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Architecto atque itaque nobis nostrum autem sunt aliquam soluta illum repellat? Nihil aliquam minima aperiam ducimus nostrum ex officia reprehenderit enim aliquid!</p>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate officia molestiae perferendis quo nemo doloremque, atque perspiciatis impedit at facilis sint totam repudiandae in fuga consequatur, sed, neque natus? Ipsam?</p>
@@ -44,7 +48,7 @@
     </section>
 
     <!--All the services provided-->
-    <section>
+    <section class="container">
     <h2>Our Services</h2>
     <!--person on phone + computer image-->
     <artical>
@@ -122,11 +126,14 @@
     <h2> Contact Us</h2>
     <h3>Send us a message</h3>
     <!--Boxes for info go under all h7-->
-    <h7>Full Name</h7>
-    <h7>Email</h7>
-    <h7>Message</h7> 
-    <h8>Send</h8>
-    </section>
+    <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" style="height:200px"></textarea>
+        <input type="submit" value="Submit">
 
     <!--embeding map-->
     <section>

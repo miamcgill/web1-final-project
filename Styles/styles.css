@@ -1,0 +1,140 @@
+/*first we start with the meyerweb reset,which equalizes all of the things, making a good blank slate to work*/
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/*my css isnt linked to the html, im going to explod.*/
+/*update: i did it, now a joke, why do programers use dark themes? because bugs are attracted to the light.*/
+
+
+/*------------------------------------------------------------
+ok i think i should start with making the nav look how it should, 
+-------------------------------------------------------------*/
+/*with this i put the nav stuff in the middle of the screen, change the color and i added a hover becasue its cool and i think that it would have one */
+.navbar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+}
+
+header{
+    color:white;
+    font-size: 100px;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.logo{
+    width:100%;
+    padding: 10px;
+}
+
+nav ul{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    list-style:none;
+}
+
+nav li{
+    padding:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    font-size:25px;
+}
+nav a:hover{
+    color:BLACK;
+    font-weight:bold;
+}
+.section:search-section {
+  display: flex;
+  width: 100%;
+  margin-top: 14px;
+  height: 44px;
+}
+
+/*i disagree with what i said so im going to do some general styling first then go back to the nav*/
+.container{
+    max-width:1200px;
+    width:90%;
+    margin:0 auto;
+}
+h1,h2,h3{
+    margin-bottom: 15px;
+}
+p{
+    margin-bottom: 15px;
+    font-size:14px;
+} 
+body{
+    background-color:whitesmoke;
+}
+/*that all just set up the general styleing which will make doing the rest easier,back to nav and header stuff*/
+ /*i need to change the size of my logo image becasue its huge, so im gonna do a banner
+ update: i  was wrong, banner is not what i want to do, i just needed to change the dimentions and
+  then i need to add the orange background */
+.nav-logo {
+  position: absolute;
+  top: 45px;
+  left: 24px;
+  width: 95px; 
+  height: auto;
+  pointer-events: none;
+  background-color:#c78c06;
+}
+
+.navbar{
+    background-color:#c78c06;
+}

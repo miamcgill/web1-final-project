@@ -55,11 +55,39 @@ table {
 ok i think i should start with making the nav look how it should, 
 -------------------------------------------------------------*/
 /*with this i put the nav stuff in the middle of the screen, change the color and i added a hover becasue its cool and i think that it would have one */
+/*i did the nav stuff but i now need to find out how to make the orange only go until the home button*/
 .navbar{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 15px 0;
+    padding: 10px 5%;
+    background-color:#222;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap: 5px;
+}
+
+.navbar li{
+    width:100%;
+    text-align:center;
+}
+
+.navbar a{
+    display:block;
+    color:#c78c06;
+    text-decoration:none;
+    font-size:0.9rem;
+    padding:10px;
+}
+.navbar a.hover{
+    background-color:#ffe6ac;
+    color:#222;
+}
+.navbar a.active{
+    background-color:#c78c06;
+    color:#222;
 }
 
 header{
@@ -73,9 +101,13 @@ header{
     "wdth" 100;
 }
 
-.logo{
+.nav-logo{
     width:100%;
     padding: 10px;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+    background-color:#c78c06;
 }
 
 nav ul{
@@ -98,7 +130,7 @@ nav a:hover{
     color:BLACK;
     font-weight:bold;
 }
-.section:search-section {
+.Search-section {
   display: flex;
   width: 100%;
   margin-top: 14px;
@@ -111,12 +143,27 @@ nav a:hover{
     width:90%;
     margin:0 auto;
 }
-h1,h2,h3{
+h1{
+    font-size: 2.2rem;
+    line-height: 1.2;
     margin-bottom: 15px;
+}
+h2{
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+h3{
+    font-size:1.3rem;
+    margin-bottom: 10px;
+}
+h4{
+    font-size:1rem;
+    margin-bottom: 10px;
 }
 p{
     margin-bottom: 15px;
-    font-size:14px;
+    font-size:0.9rem;
 } 
 body{
     background-color:whitesmoke;
@@ -137,4 +184,341 @@ body{
 
 .navbar{
     background-color:#c78c06;
+}
+/*hello, im going to tell another joke becasue this is not very fun, What is a web developer’s favorite tea?........URL Grey  
+thank you thank you ill be here for the next couple hours struggling with this project*/
+
+/*im jumping around a lot with what im doing but im gonna try the WELCOME section now*/
+body header{
+    position:relative;
+    overflow:hidden;
+    min-height:400px;
+    padding: 60px 5%;
+    background-color:#222;
+    color:white;
+}
+body header img{
+    
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:0;
+}
+/*i had to look up how to so the darkthing over the image also if you really want to get into my mindset while marking this i suggest you play some one direction because thats whats getting me throught this*/
+body header::before{
+    content:"";
+    position:absolute;
+    background-color:#222;
+    inset:0;
+    opacity:0.5;
+    z-index:1;
+}
+body header h1{
+    position:relative;
+    z-index:2;
+    font-size: 2.2rem;
+}
+body header p{
+    position:relative;
+    z-index:2;
+    font-size: 0.9rem;
+    margin-bottom:20px;
+}
+/*at the moment ive lost my connect with us button i think it ran away but this is the code for it anyway*/
+body header button{
+    background-color:#c78c06;
+    border:none;
+    color:#222;
+    padding: 15px 20px;
+    font-size: 0.9rem;
+    cursor:pointer;
+}
+body header button:hover{
+    background-color:#ffe6ac;
+}
+
+
+/*search bar time becasue i was putting it off*/
+.Search-section{
+    background-color:#222;
+    padding: 10px 5%;
+    display:flex;
+    gap: 5px;
+}
+.Search-section input{
+    width:100%;
+    padding:10px;
+    border:1px solid white;
+    font-size:0.9rem;
+}
+.Search-section form{
+    flex:1;
+}
+.Search-section button{
+    background-color:#c78c06;
+    border:none;
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+/*ok this search bar is a lot harder then i thought it was going to be but i got it YAY🥳*/
+
+/*about us section time, i hope its easier then the search bar 🤞*/
+
+ main{
+    width:100%;
+ }
+ main section:nth-of-type(1){
+    background-color:#ffe6ac;
+    padding: 25px 5%;
+ }
+ main section:nth-of-type(1) img{
+    width:100%;
+    height:auto;
+    margin-top:15px;
+ }
+
+ /*easy peasy lemon squeezy, now all the services*/
+
+main section:nth-of-type(2){
+    background-color:white;
+    padding: 25px 5%;
+}
+
+main section:nth-of-type(2) article{
+    background-color:#ffe6ac;
+    margin-bottom:20px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+}
+main section:nth-of-type(2) article img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    order:-1;
+}
+main section:nth-of-type(2) article h3{
+    padding:15px 15px 0;
+}
+main section:nth-of-type(2) article p{
+    padding :0 15px;
+}
+main section:nth-of-type(2) article button{
+    background-color:#222;
+    color:white;
+    border:none;
+    padding:15px;
+    margin: 0 15px 15px;
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+main section:nth-of-type(2) article button:hover{
+    background-color:#c78c06;
+    color:#222;
+}
+/*WOWZER that was fast! im feeling great about this so im gonna tell a joke, Why did the computer teacher quit? He lost his drive.*/
+
+/*ok now im going to work on the our vision part*/
+
+main > section:nth-of-type(3) {
+    position: relative;
+    overflow: hidden;
+    color: white;
+    background-color: #222;
+    padding: 50px 5%;
+}
+
+main > section:nth-of-type(3) img {
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+
+}
+
+main > section:nth-of-type(3)::before {
+    content:"";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(34, 34, 34, 0.6);
+    z-index: 1;
+}
+
+main > section:nth-of-type(3) h2, 
+main > section:nth-of-type(3) p,
+main > section:nth-of-type(3) button {
+    position:relative;
+    z-index: 2;
+}
+
+main > section:nth-of-type(3) h2 {
+    color: white;
+}
+
+main > section:nth-of-type(3) button {
+    background-color: #222;
+    color: white;
+    border: 1px solid #c78c06;
+    padding: 15px 20px;
+    cursor: pointer;
+}
+
+main > section:nth-of-type(3) button:hover {
+    background-color: #c78c06;
+    color: #222;
+}
+
+/*the our team part i think is going to be very simaler to the services page*/
+
+main > section:nth-of-type(4) {
+    background-color: white;
+    padding: 25px 5%;
+}
+
+main > section:nth-of-type(4) article {
+    background-color: #ffe6ac;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+main > section:nth-of-type(4) article img {
+    width: 100%;
+    height: 240%;
+    object-fit: cover;
+    order: -1;
+}
+ 
+main > section:nth-of-type(4) article h3 {
+    padding: 15px 15px 0;
+}
+
+main > section:nth-of-type(4) article h4,
+main > section:nth-of-type(4) article p {
+    padding: 0 15px;
+}
+
+main > section:nth-of-type(4) article h4 {
+    border-bottom: 2px solid #c78c06;
+    padding-bottom: 10px;
+}
+
+/*i think im going to have to look on the brightspace to see how to do the contact us page becasue im unsure how*/
+
+main > section:nth-of-type(5) {
+    background-color: white;
+    padding: 25px 5%;
+}
+
+main > section:nth-of-type(5) form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+main > section:nth-of-type(5) label {
+    font-size: 0.9rem;
+}
+
+main > section:nth-of-type(5) input,
+main > section:nth-of-type(5) textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    font-size: 0.9rem;
+}
+
+main > section:nth-of-type(5) textarea {
+    height: 200px;
+    resize: vertical;
+}
+
+main > section:nth-of-type(5) input[type="submit"] {
+    width: fit-content;
+    background-color: lightgray;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/*hours of operatoin*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th {
+    background-color: #ffe6ac;
+    color: #222;
+    font-weight: bold;
+}
+
+td,
+th{
+    border: 1px solid #222;
+    padding: 12px;
+    text-align: left;
+    font-size: 0.85rem;
+} 
+
+
+/*map time, luckuly this is still pretty fresh in my mind becase we did it recently*/
+
+main >section:nth-of-type(5) > section:first-pf-type iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    margin: 15px 0;
+}
+
+footer {
+    background-color: #222;
+    color: #c78c06;
+    padding: 25px 5%;
+    text-align: left;
+}
+
+footer p {
+    font-size: 0.8rem;
+}
+
+footer u {
+    color: #c78c06;
+}
+
+/*YAY all the main stuff is done!!! 🥳 now i have to do the desktop stuff */
+
+
+@media screen and (min-width: 760px) {
+    /* first nav*/
+    .navbar {
+        padding: 10px 5%;
+    }
+    .navbar ul {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+    .navbar li {
+        width: auto;
+    }
+    .navbar a {
+        padding: 15px 20px;
+    }
+    /* then search*/
+
+
+
+
 }
